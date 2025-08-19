@@ -1,0 +1,10 @@
+<!-- public/images/service_finance.svg -->
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" rx="10" fill="#EEF2FF"/>
+<rect x="50" y="70" width="100" height="80" rx="10" fill="blue" fill-opacity="0.7"/>
+<path d="M50 70L150 70L150 150L50 150L50 70Z" stroke="indigo" stroke-width="5"/>
+<path d="M70 90L130 90" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M70 110L130 110" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M70 130L130 130" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<text x="100" y="115" font-family="Arial" font-size="40" fill="white" text-anchor="middle">💰</text>
+</svg>

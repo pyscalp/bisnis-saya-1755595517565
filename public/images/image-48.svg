@@ -1,0 +1,12 @@
+<!-- public/images/service_organization.svg -->
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" rx="10" fill="#F0F9FF"/>
+<rect x="70" y="30" width="60" height="40" rx="5" fill="blue" fill-opacity="0.7"/>
+<rect x="30" y="90" width="60" height="40" rx="5" fill="indigo" fill-opacity="0.7"/>
+<rect x="110" y="90" width="60" height="40" rx="5" fill="purple" fill-opacity="0.7"/>
+<rect x="70" y="150" width="60" height="40" rx="5" fill="blue" fill-opacity="0.7"/>
+<path d="M100 70L100 90" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M60 110L140 110" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<path d="M100 130L100 150" stroke="white" stroke-width="5" stroke-linecap="round"/>
+<text x="100" y="115" font-family="Arial" font-size="40" fill="white" text-anchor="middle">🏢</text>
+</svg>

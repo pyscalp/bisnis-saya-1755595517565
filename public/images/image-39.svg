@@ -1,0 +1,9 @@
+<!-- public/images/about_vision.svg -->
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" rx="20" fill="#E0F2FE"/>
+<path d="M100 30L170 70V130L100 170L30 130V70L100 30Z" fill="blue" fill-opacity="0.7"/>
+<path d="M100 50L150 75V125L100 150L50 125V75L100 50Z" fill="indigo" fill-opacity="0.7"/>
+<path d="M100 70L130 85V115L100 130L70 115V85L100 70Z" fill="purple" fill-opacity="0.7"/>
+<circle cx="100" cy="100" r="20" fill="white"/>
+<path d="M100 90L110 100L100 110L90 100L100 90Z" fill="#6B21A8"/>
+</svg>

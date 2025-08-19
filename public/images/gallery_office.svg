@@ -1,0 +1,13 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="300" height="200" rx="10" fill="#E0F7FA"/>
+<rect x="30" y="30" width="240" height="140" rx="5" fill="white"/>
+<rect x="50" y="50" width="60" height="40" rx="3" fill="blue" fill-opacity="0.7"/>
+<rect x="120" y="50" width="60" height="40" rx="3" fill="indigo" fill-opacity="0.7"/>
+<rect x="190" y="50" width="60" height="40" rx="3" fill="purple" fill-opacity="0.7"/>
+<rect x="50" y="110" width="60" height="40" rx="3" fill="blue" fill-opacity="0.7"/>
+<rect x="120" y="110" width="60" height="40" rx="3" fill="indigo" fill-opacity="0.7"/>
+<rect x="190" y="110" width="60" height="40" rx="3" fill="purple" fill-opacity="0.7"/>
+<path d="M150 170L150 180" stroke="#6B21A8" stroke-width="5" stroke-linecap="round"/>
+<path d="M130 180L170 180" stroke="#6B21A8" stroke-width="5" stroke-linecap="round"/>
+<text x="150" y="100" font-family="Arial" font-size="24" fill="white" text-anchor="middle">🏢</text>
+</svg>
